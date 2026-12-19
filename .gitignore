@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local Grafana backup
+grafana-backup/
+
+# Temporary files
+*.log

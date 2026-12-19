@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+python-dotenv
+google-genai
+langchain
+langchain-google-genai
+mcp
+prometheus-client
